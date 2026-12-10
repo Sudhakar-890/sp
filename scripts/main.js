@@ -1,5 +1,4 @@
-const countdownText = document.querySelector("#countDown");
-countDownText.innerText = 10;
+let countDownText = document.querySelector("#countDown");
 
 function countDown(){
     let countDown = 10;

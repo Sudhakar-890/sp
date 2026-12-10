@@ -9,7 +9,7 @@ body{
     width:100vw;
     height:100vh;
     scrollbar-width:none;
-
+    font-family: 'new times'
 }
 
 main{
@@ -29,6 +29,10 @@ main{
     background-color:gold;
     border-radius:20px;
     padding:10px;
+}
+
+#countDown{
+    text
 }
 
 
