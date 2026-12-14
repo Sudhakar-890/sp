@@ -1,14 +1,16 @@
 let countDownText = document.querySelector("#countDown");
-
-function countDown(){
-    let countDown = 10;
-
+console.log("iam js")
+let countDown = 10;
+function countDownFunc(){
+    
     if(countDown==0){
         countDownText.innerText = "Happy Birthday"
     }
     else{
         countDown-=1
+        console.log(countDownText);
         countDownText.innerText = countDown;
-        setTimeout(() => countDown, 1000);
     }
+    
 }
+setInterval(()=>countDownFunc(),1000);
