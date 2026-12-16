@@ -1,21 +1,59 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="meta" content="width=device-width, initial-scale=1.0">
-    <title>birthday wishes !</title>
-    <!-- linked styles -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Countdown 🎂</title>
     <link rel="stylesheet" href="./styles/index.css">
 </head>
 
 <body>
-    <main>
-        <section id="countDownBox">
-            <p id="countDown">0</p>
-        </section>
-    </main>
-    <script src="./scripts/main.js"></script>
+
+    <div class="container">
+
+        <div class="emoji">💌</div>
+
+        <h1>Birthday Countdown!</h1>
+
+        <p class="subtitle">
+            Someone special is getting closer to her big day! 💖
+        </p>
+
+        <div class="countdown">
+
+            <div class="time-box">
+                <h2 id="days">00</h2>
+                <p>Days</p>
+            </div>
+
+            <div class="time-box">
+                <h2 id="hours">00</h2>
+                <p>Hours</p>
+            </div>
+
+            <div class="time-box">
+                <h2 id="minutes">00</h2>
+                <p>Minutes</p>
+            </div>
+
+            <div class="time-box">
+                <h2 id="seconds">00</h2>
+                <p>Seconds</p>
+            </div>
+
+        </div>
+
+        <p class="message" id="message">
+            Let the birthday excitement begin! 💕
+        </p>
+
+        <footer>
+            Made with love ❤️
+        </footer>
+
+    </div>
+    <script src="./scripts/main.js" type="module"></script>
 </body>
 
 </html>
