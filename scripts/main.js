@@ -1,14 +1,16 @@
 import dayjs from "https://cdn.jsdelivr.net/npm/dayjs@1/+esm";
 
 // Birthday date: 27 December 2026
-let birthday = new Date("December 27, 2026 13:27:50").getTime();
+
+let birthday = dayjs("2026-12-27").valueOf();
 console.log(birthday)
 let countdownFunc = '';
 function updateCountdown() {
 
-    const now = new Date().getTime();
+    const now = dayjs().valueOf();
     // console.log(now)
-    const difference = birthday - now;
+    // const difference = birthday.diff(now);
+    const difference = birthday - now; 
 
 
     if (difference <= 0) {
@@ -19,8 +21,8 @@ function updateCountdown() {
         document.getElementById("seconds").innerText = "00";
         clearInterval(countdownFunc)
         setTimeout(() => updateCountdown, 10000); //86400000
-        birthday = birthday + (g)
-        document.getElementById("message").innerText = "Happy Birthday! My darll 🤞😉💖";
+        birthday = dayjs(birthday).add()
+        document.getElementById("message").innerText = "The World Got Brighter Today. Happy Birthday, Queen!😘\nHappy Birthday! My darll 🤞😉💖\nHappy Birthday! My Chelllooo 🫂🤗";
         return;
     }
 
