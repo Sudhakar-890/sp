@@ -1,9 +1,12 @@
 import dayjs from "https://cdn.jsdelivr.net/npm/dayjs@1/+esm";
+import {renderCountdownBox} from "./birthday walkthrough.js";
 
 // Birthday date: 27 December 2026
+// let birthday = dayjs("2026-12-27 00:00:00").valueOf();
 
-let birthday = dayjs("2026-12-27").valueOf();
-console.log(birthday)
+// test date
+let birthday = dayjs().add(20,"second").valueOf();
+// console.log(birthday)
 let countdownFunc = '';
 function updateCountdown() {
 
@@ -12,16 +15,18 @@ function updateCountdown() {
     // const difference = birthday.diff(now);
     const difference = birthday - now; 
 
-
+    // console.log("difference : ",difference)
     if (difference <= 0) {
 
         document.getElementById("days").innerText = "00";
         document.getElementById("hours").innerText = "00";
         document.getElementById("minutes").innerText = "00";
         document.getElementById("seconds").innerText = "00";
-        clearInterval(countdownFunc)
-        setTimeout(() => updateCountdown, 10000); //86400000
-        birthday = dayjs(birthday).add()
+        clearInterval(countdownFunc);
+        // console.log("if block")
+        setTimeout(NextBirthdayCountdown, 86400000); //86400000
+        birthday = dayjs(birthday).add(1,"year");
+        renderCountdownBox();
         document.getElementById("message").innerText = "The World Got Brighter Today. Happy Birthday, Queen!😘\nHappy Birthday! My darll 🤞😉💖\nHappy Birthday! My Chelllooo 🫂🤗";
         return;
     }
@@ -51,5 +56,8 @@ function updateCountdown() {
 
 // Update every second
 updateCountdown();
-countdownFunc = setInterval(updateCountdown, 1000);
+NextBirthdayCountdown();
+function NextBirthdayCountdown(){
+    countdownFunc = setInterval(updateCountdown, 1000);
+}
 
