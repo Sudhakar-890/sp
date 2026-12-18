@@ -23,6 +23,12 @@ body {
     max-width: 650px;
     width: 100%;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+/*     display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between; */
+    height: auto;
+    transition: height 2s ease;
 }
 
 .emoji {
@@ -32,6 +38,8 @@ body {
 
 .countdownContainer{
     width: 100%;
+    transition:2s;
+    overflow: hidden;
 }
 
 h1 {
@@ -76,6 +84,8 @@ h1 {
     color: #e75480;
     font-size: 20px;
     font-weight: bold;
+    height: min-content;
+    margin-top:20px;
 }
 
 footer {
