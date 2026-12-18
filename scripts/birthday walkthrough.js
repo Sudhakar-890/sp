@@ -6,4 +6,37 @@ export function renderCountdownBox(){
         countDownChildren[i].classList.add("opacityTransition");
     }
     document.querySelector(".container").style.height = "340px";
+    setTimeout(getReadyCount,3000); //13000
+}
+
+let delay = () =>{
+    return new Promise(resolve=>setTimeout(resolve,1000));
+}
+
+async function getReadyCount(){
+    let div1 = document.createElement("div");
+    div1.classList.add("ready");
+    document.body.appendChild(div1);
+    div1 = document.querySelector(".ready");
+    const boole = false;
+    for(let i = 5;i>=0;i--){
+        console.log(i)
+        await delay();
+        div1.innerText = `${i}`;
+        console.log(!boole)
+        if(!boole){
+            div1.classList.add('slidingCount');
+        }
+    }
+    await delay();
+    fullZoom(div1);
+}
+
+function fullZoom(div1){
+    div1.classList.remove("ready");
+    div1.style.display = "none";
+
+    // zooming into the conatiner
+    const conatiner = document.querySelector(".container");
+    conatiner.style.transform = "scale(10)"
 }

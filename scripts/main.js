@@ -57,7 +57,7 @@ function updateCountdown() {
     return;
 }
 
-// Update every second
+// Update seconds
 updateCountdown();
 NextBirthdayCountdown();
 function NextBirthdayCountdown(){

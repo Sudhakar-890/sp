@@ -23,6 +23,7 @@ body {
     align-items: center;
     text-align: center;
     padding: 20px;
+    transition: background 1s;
 }
 
 .container {
