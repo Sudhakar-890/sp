@@ -37,6 +37,11 @@ function fullZoom(div1){
     div1.style.display = "none";
 
     // zooming into the conatiner
-    const conatiner = document.querySelector(".container");
-    conatiner.style.transform = "scale(10)"
+    const container = document.querySelector(".container");
+    container.classList.add("containerZoom");
+    const containerChild = container.children;
+    console.log(containerChild);
+    for(let i=0;i<containerChild.length;i++){
+       containerChild[i].classList.add("childOpacity");
+    }
 }
