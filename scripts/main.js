@@ -27,7 +27,10 @@ function updateCountdown() {
         setTimeout(NextBirthdayCountdown, 86400000); //86400000
         birthday = dayjs(birthday).add(1,"year");
         renderCountdownBox();
-        document.getElementById("message").innerText = "The World Got Brighter Today. Happy Birthday, Queen!😘\nHappy Birthday! My darll 🤞😉💖\nHappy Birthday! My Chelllooo 🫂🤗";
+        const message = document.getElementById("message");
+        message.innerHTML = `<p>The World Got Brighter Today.<br> Happy Birthday, Queen!😘<br>Happy Birthday! My darll 🤞😉💖<br>Happy Birthday! My Chelllooo 🫂🤗</p><span style="color:gold;font-size:1.5rem">My Preethuu Mahh</span> `;
+        message.classList.add("birthdayText");
+        document.querySelector(".emoji").classList.add("emojiAnimation");
         return;
     }
 

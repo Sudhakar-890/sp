@@ -1,13 +1,22 @@
 * {
     margin: 0;
     padding: 0;
+    font-size:13px;
     box-sizing: border-box;
-    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color:white;
+}
+
+.edu-vic-wa-nt-hand{
+  font-family: "Edu VIC WA NT Hand", cursive;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  word-spacing: 3px;
+  font-style: normal;
 }
 
 body {
     font-family: 'Arial', sans-serif;
-    background: linear-gradient(135deg, #ffe0ec, #fbc2eb);
+    background: linear-gradient(135deg, #f14587, #792762);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -17,17 +26,14 @@ body {
 }
 
 .container {
-    background: rgba(255, 255, 255, 0.85);
+    background: rgb(243, 18, 18);
     padding: 40px 25px;
     border-radius: 25px;
     max-width: 650px;
     width: 100%;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-/*     display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-between; */
-    height: auto;
+    box-shadow: 0 0px 30px rgba(255, 255, 255, 0.863);
+
+    height: 600px;
     transition: height 2s ease;
 }
 
@@ -38,18 +44,19 @@ body {
 
 .countdownContainer{
     width: 100%;
-    transition:2s;
+    transition:all 1s;
     overflow: hidden;
 }
 
 h1 {
-    color: #e75480;
+    color: #a6ff00;
     font-size: 36px;
     margin-bottom: 15px;
+    text-shadow: 0 0 5px rgb(204, 0, 255);
 }
 
 .subtitle {
-    color: #777;
+    color: #00ccff;
     font-size: 18px;
     margin-bottom: 30px;
 }
@@ -57,22 +64,22 @@ h1 {
 .countdown {
     display: flex;
     justify-content: center;
-    gap: 15px;
+    gap: 10px;
     flex-wrap: wrap;
-    margin-bottom: 30px;
+    margin-bottom: 0px;
 }
 
 .time-box {
     background: #ff85a2;
     color: white;
-    padding: 20px 10px;
+    padding: 10px 5px;
     border-radius: 15px;
-    min-width: 100px;
+    min-width: 80px;
     flex: 1;
 }
 
 .time-box h2 {
-    font-size: 35px;
+    font-size: 25px;
 }
 
 .time-box p {
@@ -81,17 +88,18 @@ h1 {
 }
 
 .message {
-    color: #e75480;
+    color: #ffffff;
     font-size: 20px;
     font-weight: bold;
     height: min-content;
-    margin-top:20px;
+    margin-top:10px;
 }
 
 footer {
     margin-top: 25px;
-    color: #999;
+    color: #d8baba;
     font-size: 13px;
+    margin-bottom: 10px;
 }
 
 /* Mobile Responsive Design */
@@ -113,15 +121,15 @@ footer {
     }
 
     .time-box {
-        min-width: 40%;
-        padding: 15px 5px;
+        min-width: 35%;
+        padding: 10px 3px;
     }
 
     .time-box h2 {
-        font-size: 28px;
+        font-size: 24px;
     }
 
     .message {
-        font-size: 17px;
+        font-size: 14px;
     }
 }
