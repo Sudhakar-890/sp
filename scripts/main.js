@@ -2,20 +2,17 @@ import dayjs from "https://cdn.jsdelivr.net/npm/dayjs@1/+esm";
 import {renderCountdownBox} from "./birthday walkthrough.js";
 
 // Birthday date: 27 December 2026
-// let birthday = dayjs("2026-12-27 00:00:00").valueOf();
+ let birthday = dayjs("2026-12-27 00:00:00").valueOf();
 
 // test date
-let birthday = dayjs().add(1,"second").valueOf();
-// console.log(birthday)
+//let birthday = dayjs().add(1,"second").valueOf();
 let countdownFunc = '';
 function updateCountdown() {
 
     const now = dayjs().valueOf();
-    // console.log(now)
     // const difference = birthday.diff(now);
     const difference = birthday - now; 
 
-    // console.log("difference : ",difference)
     if (difference <= 0) {
 
         document.getElementById("days").innerText = "00";
@@ -23,7 +20,6 @@ function updateCountdown() {
         document.getElementById("minutes").innerText = "00";
         document.getElementById("seconds").innerText = "00";
         clearInterval(countdownFunc);
-        // console.log("if block")
         setTimeout(NextBirthdayCountdown, 86400000); //86400000
         birthday = dayjs(birthday).add(1,"year");
         renderCountdownBox();
