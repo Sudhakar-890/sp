@@ -1,3 +1,5 @@
+import {letter} from "./convo.js";
+
 export function renderCountdownBox(){
     const countDownContainer = document.querySelector(".countdownContainer");
     const countDownChildren = countDownContainer.children;
@@ -5,12 +7,12 @@ export function renderCountdownBox(){
     for(let i = 0;i<countDownChildren.length;i++){
         countDownChildren[i].classList.add("opacityTransition");
     }
-    document.querySelector(".container").style.height = "340px";
+    document.querySelector(".container").style.height = "360px";
     setTimeout(getReadyCount,3000); //13000
 }
 
-let delay = () =>{
-    return new Promise(resolve=>setTimeout(resolve,1000));
+let delay = (ms=1000) =>{
+    return new Promise(resolve=>setTimeout(resolve,ms)); /*1000*/
 }
 
 async function getReadyCount(){
@@ -18,7 +20,7 @@ async function getReadyCount(){
     div1.classList.add("ready");
     document.body.appendChild(div1);
     div1 = document.querySelector(".ready");
-    const boole = false;
+    let boole = false;
     for(let i = 5;i>=0;i--){
         console.log(i)
         await delay();
@@ -26,22 +28,27 @@ async function getReadyCount(){
         console.log(!boole)
         if(!boole){
             div1.classList.add('slidingCount');
+            boole = true;
         }
     }
     await delay();
     fullZoom(div1);
 }
 
-function fullZoom(div1){
+// zooming the container
+
+async function fullZoom(div1){
     div1.classList.remove("ready");
     div1.style.display = "none";
 
-    // zooming into the conatiner
+    // zooming into the container
     const container = document.querySelector(".container");
     container.classList.add("containerZoom");
     const containerChild = container.children;
-    console.log(containerChild);
     for(let i=0;i<containerChild.length;i++){
        containerChild[i].classList.add("childOpacity");
     }
+    await delay(2000);
+    container.innerHTML = "";
+    letter(container);
 }
