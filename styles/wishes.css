@@ -19,9 +19,68 @@
 
 @keyframes clickHere{
   from{
-    text-shadow: 0 0 300px rgba(255, 255, 255, 1);
-    transform:scale(2.1);
+    text-shadow: 0 0 30000px rgba(255, 255, 255, 1);
+    transform:scale(2.3);
   }
 }
 
 /*blank letter rising*/
+
+.whiteBoard{
+  width:90vw;
+  height:90vh;
+  border-radius:0 50px 50px;
+  background:rgba(238, 238, 237, 1);
+  box-shadow:2px 2px 10px #42445ABA, inset -5px -5px 10px rgba(37, 43, 27, 1);
+  padding:20px;
+}
+
+@keyframes openWhiteBoard{
+  from{
+    width: 5vw;
+    height: 3vh;
+    border-radius: 50%;
+  }
+  
+}
+
+.whiteBoard p{
+  color:red;
+  animation: glowing ease-in-out infinite alternate;
+  overflow:hidden;
+  text-align: left;
+}
+
+@keyframes glowing{
+  from{
+    text-shadow:2px 2px 5px rgba(72, 81, 184, 1), -2px -2px 5px rgba(178, 255, 59, 1);
+  }
+  to{
+    text-shadow:-2px -2px 5px rgba(72, 81, 184, 1), 2px 2px 5px rgba(178, 255, 59, 1);
+  }
+}
+
+.whiteBoard p span{
+  color:inherit;
+  font-size: large;
+  font-weight: 500;
+}
+
+.enterAnimation{
+  animation:enterAnimation 1s ease-in;
+}
+
+@keyframes enterAnimation{
+  from{
+    transform : scale(30);
+    opacity: 0;
+  }
+}
+
+@keyframes minimizeLetter{
+  to{
+    width:5vw;
+    height:3vh;
+    border-radius:50%;
+  }
+}

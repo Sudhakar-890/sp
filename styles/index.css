@@ -139,3 +139,27 @@ footer {
         font-size: 14px;
     }
 }
+
+.overlay{
+    background-color: hsla(258, 49%, 23%, 0.507);
+    backdrop-filter: blur(2px);
+    position: fixed;
+    top:0;
+    right:0;
+    bottom:0;
+    left:0;
+    z-index:100;
+    pointer-events: none;
+    opacity: 0;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    transition:all 1s;
+}
+
+/* canvas */
+
+canvas{
+    z-index:90;
+    position:absolute;
+}
