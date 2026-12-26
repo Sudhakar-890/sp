@@ -57,38 +57,38 @@ async function enterImageGallery(){
     <section id="overlaySection">
     <div class="top">
      <div class="topSlide">
-      <div><img src="./assets/images/1.jpg"></div>
-      <div><img src="./assets/images/2.jpg"></div>
-      <div><img src="./assets/images/9.jpg"></div>
-      <div><img src="./assets/images/4.jpg"></div>
-      <div><img src="./assets/images/5.jpg"></div>
+      <div><img src="./assets/image/1.jpg"></div>
+      <div><img src="./assets/image/2.jpg"></div>
+      <div><img src="./assets/image/9.jpg"></div>
+      <div><img src="./assets/image/4.jpg"></div>
+      <div><img src="./assets/image/5.jpg"></div>
       <!--copy-->
-      <div><img src="./assets/images/1.jpg"></div>
-      <div><img src="./assets/images/2.jpg"></div>
-      <div><img src="./assets/images/9.jpg"></div>
-      <div><img src="./assets/images/4.jpg"></div>
-      <div><img src="./assets/images/5.jpg"></div>
+      <div><img src="./assets/image/1.jpg"></div>
+      <div><img src="./assets/image/2.jpg"></div>
+      <div><img src="./assets/image/9.jpg"></div>
+      <div><img src="./assets/image/4.jpg"></div>
+      <div><img src="./assets/image/5.jpg"></div>
      </div>
     </div>
     <div class="middle">
      <div class="mainImg">
-      <img src="./assets/images/6.jpg">
+      <img src="./assets/image/6.jpg">
      </div>
     </div>
     
     <div class="bottom">
      <div class="bottomSlide">
-     <div><img src="./assets/images/6.jpg"></div>
-      <div><img src="./assets/images/7.jpg"></div>
-      <div><img src="./assets/images/8.jpg"></div>
-      <div><img src="./assets/images/3.jpg"></div>
-      <div><img src="./assets/images/10.jpg"></div>
+     <div><img src="./assets/image/6.jpg"></div>
+      <div><img src="./assets/image/7.jpg"></div>
+      <div><img src="./assets/image/8.jpg"></div>
+      <div><img src="./assets/image/3.jpg"></div>
+      <div><img src="./assets/image/10.jpg"></div>
       <!--copy-->
-      <div><img src="./assets/images/6.jpg"></div>
-      <div><img src="./assets/images/7.jpg"></div>
-      <div><img src="./assets/images/8.jpg"></div>
-      <div><img src="./assets/images/3.jpg"></div>
-      <div><img src="./assets/images/10.jpg"></div>
+      <div><img src="./assets/image/6.jpg"></div>
+      <div><img src="./assets/image/7.jpg"></div>
+      <div><img src="./assets/image/8.jpg"></div>
+      <div><img src="./assets/image/3.jpg"></div>
+      <div><img src="./assets/image/10.jpg"></div>
     </div>
     </div>
   </section>
@@ -96,7 +96,7 @@ async function enterImageGallery(){
 
  const mainImg = document.querySelector(".mainImg img")
  for(let i=1;i<=10;i++){
-  mainImg.src = `./assets/images/${i}.jpg`;
+  mainImg.src = `./assets/image/${i}.jpg`;
   await delay(5000);
   if(i==10){
     i=1;
