@@ -8,7 +8,7 @@ export function renderCountdownBox(){
         countDownChildren[i].classList.add("opacityTransition");
     }
     document.querySelector(".container").style.height = "360px";
-    setTimeout(getReadyCount,3000); //13000
+    setTimeout(getReadyCount,8000); //13000
 }
 
 let delay = (ms=1000) =>{

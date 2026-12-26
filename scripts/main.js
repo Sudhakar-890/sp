@@ -2,10 +2,10 @@ import dayjs from "https://cdn.jsdelivr.net/npm/dayjs@1/+esm";
 import {renderCountdownBox} from "./birthday walkthrough.js";
 
 // Birthday date: 27 December 2026
-// let birthday = dayjs("2026-12-27 00:00:00").valueOf();
+let birthday = dayjs("2026-12-27 00:00:00").valueOf();
 
 // test date
-let birthday = dayjs().add(1,"second").valueOf();
+//let birthday = dayjs().add(1,"second").valueOf();
 // console.log(birthday)
 let countdownFunc = '';
 function updateCountdown() {

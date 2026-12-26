@@ -52,6 +52,7 @@ async function enterImageGallery(){
   
  let overlay = document.querySelector('.overlay');
  overlay.style.opacity = "1";
+ document.querySelector("body").style.background = "black";
  overlay.innerHTML=
  `
     <section id="overlaySection">
@@ -62,12 +63,23 @@ async function enterImageGallery(){
       <div><img src="./assets/image/9.jpg"></div>
       <div><img src="./assets/image/4.jpg"></div>
       <div><img src="./assets/image/5.jpg"></div>
+            <div><img src="./assets/image/11.jpg"></div>
+      <div><img src="./assets/image/12.jpg"></div>
+      <div><img src="./assets/image/19.jpg"></div>
+      <div><img src="./assets/image/14.jpg"></div>
+      <div><img src="./assets/image/15.jpg"></div>
       <!--copy-->
       <div><img src="./assets/image/1.jpg"></div>
       <div><img src="./assets/image/2.jpg"></div>
       <div><img src="./assets/image/9.jpg"></div>
       <div><img src="./assets/image/4.jpg"></div>
       <div><img src="./assets/image/5.jpg"></div>
+      
+      <div><img src="./assets/image/11.jpg"></div>
+      <div><img src="./assets/image/12.jpg"></div>
+      <div><img src="./assets/image/19.jpg"></div>
+      <div><img src="./assets/image/14.jpg"></div>
+      <div><img src="./assets/image/15.jpg"></div>
      </div>
     </div>
     <div class="middle">
@@ -78,7 +90,13 @@ async function enterImageGallery(){
     
     <div class="bottom">
      <div class="bottomSlide">
-     <div><img src="./assets/image/6.jpg"></div>
+     <div><img src="./assets/image/16.jpg"></div>
+      <div><img src="./assets/image/17.jpg"></div>
+      <div><img src="./assets/image/18.jpg"></div>
+      <div><img src="./assets/image/13.jpg"></div>
+      <div><img src="./assets/image/10.jpg"></div>
+      
+      <div><img src="./assets/image/6.jpg"></div>
       <div><img src="./assets/image/7.jpg"></div>
       <div><img src="./assets/image/8.jpg"></div>
       <div><img src="./assets/image/3.jpg"></div>
@@ -88,7 +106,13 @@ async function enterImageGallery(){
       <div><img src="./assets/image/7.jpg"></div>
       <div><img src="./assets/image/8.jpg"></div>
       <div><img src="./assets/image/3.jpg"></div>
-      <div><img src="./assets/image/10.jpg"></div>
+      <div><img src="./assets/image/11.jpg"></div>
+      
+      <div><img src="./assets/image/16.jpg"></div>
+      <div><img src="./assets/image/17.jpg"></div>
+      <div><img src="./assets/image/18.jpg"></div>
+      <div><img src="./assets/image/13.jpg"></div>
+      <div><img src="./assets/image/11.jpg"></div>
     </div>
     </div>
   </section>
